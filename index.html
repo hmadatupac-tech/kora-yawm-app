@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تطبيق كورة اليوم</title>
+<meta name="theme-color" content="#0a3b2a">
+<style>
+  :root{--g:#0a3b2a;--g2:#12634a;--ink:#e8f5ee}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:linear-gradient(160deg,var(--g),#06281d);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .card{width:100%;max-width:460px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:26px 22px;text-align:center}
+  .ball{width:88px;height:88px;border-radius:22px;background:var(--g2);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:44px}
+  h1{margin:0 0 6px;font-size:26px}
+  p.sub{margin:0 0 20px;color:#b9d6c8;font-size:14px;line-height:1.7}
+  a.dl{display:block;background:#19c37d;color:#04251a;font-weight:800;font-size:18px;text-decoration:none;padding:16px;border-radius:14px;margin:8px 0 6px}
+  a.dl:active{transform:scale(.99)}
+  .meta{font-size:12px;color:#9dc3b1;margin:8px 0 18px}
+  ol{text-align:right;padding-inline-start:20px;margin:0;color:#d7ece1;font-size:14px;line-height:2}
+  ol li{margin-bottom:2px}
+  .note{margin-top:16px;font-size:12px;color:#9dc3b1;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="ball">⚽</div>
+  <h1>تطبيق كورة اليوم</h1>
+  <p class="sub">الموقع جوه التطبيق — أخبار وماتشات ونتايج وترتيب، وإشعار أول ما ينزل خبر جديد.</p>
+  <a class="dl" id="dl" href="https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.0.apk">تحميل التطبيق (APK)</a>
+  <div class="meta" id="meta">نسخة 1.0.0 · حجم صغير · مجاني بالكامل</div>
+
+  <ol>
+    <li>اضغط «تحميل التطبيق» من موبايلك.</li>
+    <li>لو ظهر تحذير إن الملف ممكن يضر الجهاز، اضغط «تحميل على أي حال».</li>
+    <li>افتح الملف من الإشعار أو من مجلد التنزيلات.</li>
+    <li>لو التثبيت اتمنع: اضغط «الإعدادات» وفعّل «السماح من هذا المصدر»، وبعدها ارجع واضغط «تثبيت».</li>
+    <li>لو ظهر Play Protect: اضغط «تثبيت على أي حال».</li>
+    <li>افتح التطبيق ووافق على الإشعارات.</li>
+  </ol>
+
+  <div class="note">عشان الإشعارات توصل والتطبيق مقفول: الإعدادات ← التطبيقات ← كورة اليوم ← البطارية ← «غير مقيّد».</div>
+</div>
+<script>
+fetch('https://raw.githubusercontent.com/hmadatupac-tech/kora-yawm-app/main/version.json', {cache:'no-store'})
+  .then(function(r){ return r.json(); })
+  .then(function(v){
+    if (v && v.apkUrl) { document.getElementById('dl').href = v.apkUrl; }
+    if (v && v.versionName) { document.getElementById('meta').textContent = 'نسخة ' + v.versionName + ' · حجم صغير · مجاني بالكامل'; }
+  })
+  .catch(function(){});
+</script>
+</body>
+</html>
