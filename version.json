@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.3.apk",
-  "notes": "الجديد في 1.0.3: الإعلانات ما تقدرش تخرّجك من الموقع أو تفتح تطبيق تاني. التنقّل جوه التطبيق للموقع نفسه ولليوتيوب/جوجل بس، وأي لينك بيحاول يفتح تطبيق خارجي بيتبلوك والتطبيق بيفضل في مكانه."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.4.apk",
+  "notes": "الجديد في 1.0.4: لينكات المصادر في المقالات وصفحة «المصادر» بقت تفتح جوه التطبيق، وأيقونة واتساب «تطوير وتصميم» بقت تفتح واتساب. أي دومين تاني لسه مبلوك."
 }
