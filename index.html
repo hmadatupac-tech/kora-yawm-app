@@ -41,7 +41,7 @@
   <div class="note">عشان الإشعارات توصل والتطبيق مقفول: الإعدادات ← التطبيقات ← كورة اليوم ← البطارية ← «غير مقيّد».</div>
 </div>
 <script>
-fetch('https://raw.githubusercontent.com/hmadatupac-tech/kora-yawm-app/main/version.json', {cache:'no-store'})
+fetch('https://api.github.com/repos/hmadatupac-tech/kora-yawm-app/contents/version.json?ref=main', {cache:'no-store', headers:{'Accept':'application/vnd.github.raw'}})
   .then(function(r){ return r.json(); })
   .then(function(v){
     if (v && v.apkUrl) { document.getElementById('dl').href = v.apkUrl; }
