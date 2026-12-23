@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.4.apk",
-  "notes": "الجديد في 1.0.4: لينكات المصادر في المقالات وصفحة «المصادر» بقت تفتح جوه التطبيق، وأيقونة واتساب «تطوير وتصميم» بقت تفتح واتساب. أي دومين تاني لسه مبلوك."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.5.apk",
+  "notes": "النسخة النهائية 1.0.5: أزرار المشاركة بقت شغالة (واتساب، تليجرام، تويتر/X، فيسبوك)، وفحص التحديث بقى فوري."
 }
