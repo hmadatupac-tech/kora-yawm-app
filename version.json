@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.0.apk",
-  "notes": "أول نسخة من تطبيق كورة اليوم: الموقع جوه التطبيق، إشعار لما ينزل خبر، وزرار تحديث."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.1.apk",
+  "notes": "الجديد في 1.0.1: إشعار أسرع (فحص كل 15 دقيقة، وكل دقيقتين والتطبيق مفتوح) · اسحب لتحت في أي صفحة عشان تحدّث فورًا · الأخبار بتتحفظ على الموبايل، لو النت قطع تشوف آخر الأخبار المحفوظة مع وقت آخر تحديث."
 }
