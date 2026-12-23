@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.1.apk",
-  "notes": "الجديد في 1.0.1: إشعار أسرع (فحص كل 15 دقيقة، وكل دقيقتين والتطبيق مفتوح) · اسحب لتحت في أي صفحة عشان تحدّث فورًا · الأخبار بتتحفظ على الموبايل، لو النت قطع تشوف آخر الأخبار المحفوظة مع وقت آخر تحديث."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.2.apk",
+  "notes": "الجديد في 1.0.2: الإشعار بقى للخبر المهم بس — لازم الخبر يكون فيه علامة «مهم» في feed.xml. أي خبر من غير العلامة مابيبعتش إشعار خالص."
 }
