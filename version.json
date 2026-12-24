@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.0.6.apk",
-  "notes": "الجديد في 1.0.6: صفحة متابعة الماتش جوه التطبيق — لينكات المصادر اللي بتفتح في تاب جديد بقت بتفتح جوه التطبيق، وأي نافذة جديدة بتمر على نفس قواعد السماح."
+  "versionCode": 8,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/hmadatupac-tech/kora-yawm-app/releases/latest/download/kora-yawm-1.1.0.apk",
+  "notes": "الجديد في 1.1.0: التطبيق بيفتح دايماً آخر نسخة من الموقع. الكاش مقفول جوه التطبيق، وأول ما ترجع له بعد ما تسيبه دقيقة أو أكتر بيعمل تحديث للصفحة لوحده، فمفيش صفحات قديمة. نفس الموقع بالظبط، والإشعارات وزرار التحديث زي ما هما."
 }
